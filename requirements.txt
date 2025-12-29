@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+tensorflow
+matplotlib
+seaborn
+torch
+transformers
+peft
+accelerate
+bitsandbytes
+datasets
+nltk
+gensim
+wordcloud
